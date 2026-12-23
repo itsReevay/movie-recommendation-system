@@ -52,7 +52,7 @@ The dataset downloads by itself on the first run. For the full walkthrough with 
 
 ## About
 
-Started as a team project of three for CPCS 331 (Artificial Intelligence I) at King Abdulaziz University, November 2025. In December 2026 I corrected the baseline, which had been rounded down to 3, and added the KNN evaluation.
+Started as a team project for CPCS 331 (Artificial Intelligence I) at King Abdulaziz University, November 2025. In December 2026 I corrected the baseline, which had been rounded down to 3, and added the KNN evaluation.
 
 The dataset is not included here because its license does not allow redistribution.
 
